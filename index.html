@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JUHIFLIX — Juhi Kothari | AI/ML &amp; Software Engineer</title>
+  <meta name="description" content="JUHIFLIX: Interactive Netflix-inspired portfolio of Juhi Kothari — AI/ML Engineer, Software &amp; Data Developer, and Published Researcher." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Hidden Audio Element for Netflix Tudum Sound -->
+  <audio id="netflix-audio" preload="auto" src="assets/netflix-sound.mp3"></audio>
+
+  <!-- ==================== CINEMATIC 'J' INTRO OVERLAY ==================== -->
+  <section id="intro-overlay" class="intro-overlay" aria-label="Juhiflix Intro Animation">
+    <div class="intro-vignette"></div>
+
+    <!-- Pre-play gate shown only if browser blocks autoplay with sound -->
+    <div id="intro-gate" class="intro-gate hidden">
+      <div class="gate-emblem" aria-hidden="true">J</div>
+      <p class="gate-kicker">ORIGINAL PORTFOLIO EXPERIENCE</p>
+      <h1 class="gate-title">JUHIFLIX</h1>
+      <p class="gate-sub">Turn on sound for the full Netflix-style J intro</p>
+      <div class="gate-actions">
+        <button id="play-intro-btn" class="btn-netflix-primary" type="button">
+          <span class="play-triangle">▶</span> Play Intro with Sound
+        </button>
+        <button id="gate-skip-btn" class="btn-netflix-ghost" type="button">
+          Enter Cover Page ›
+        </button>
+      </div>
+    </div>
+
+    <!-- Animated J Ribbon + Spectrum Light Streaks -->
+    <div id="intro-stage" class="intro-stage">
+      <div id="j-emblem-wrap" class="j-emblem-wrap">
+        <svg class="j-ribbon-svg" viewBox="0 0 220 280" width="220" height="280" role="img" aria-label="Juhiflix J Logo">
+          <defs>
+            <linearGradient id="jGradBright" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff1f2c" />
+              <stop offset="48%" stop-color="#e50914" />
+              <stop offset="100%" stop-color="#b20710" />
+            </linearGradient>
+            <linearGradient id="jGradShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#6e0207" />
+              <stop offset="55%" stop-color="#a8060e" />
+              <stop offset="100%" stop-color="#3c0003" />
+            </linearGradient>
+            <linearGradient id="jGradBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ff4b55" />
+              <stop offset="100%" stop-color="#e50914" />
+            </linearGradient>
+            <filter id="jGlow" x="-30%" y="-30%" width="160%" height="160%">
+              <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#e50914" flood-opacity="0.72" />
+            </filter>
+          </defs>
+
+          <!-- Top serif / horizontal crown -->
+          <path class="j-part j-crown" d="M68 24 L178 24 L178 62 L68 62 Z" fill="url(#jGradBevel)" />
+          <!-- Folded ribbon shadow inside the J curve -->
+          <path class="j-part j-fold" d="M126 58 L168 58 L168 184 C168 232 136 258 92 258 C56 258 34 238 26 212 L62 194 C66 208 77 218 92 218 C113 218 126 204 126 180 Z" fill="url(#jGradShadow)" />
+          <!-- Main glowing vertical ribbon + hook -->
+          <path class="j-part j-stem" filter="url(#jGlow)" d="M128 24 L172 24 L172 180 C172 228 140 258 94 258 C58 258 32 238 24 208 L63 190 C68 206 79 216 94 216 C115 216 128 202 128 178 Z" fill="url(#jGradBright)" />
+          <!-- Crisp diagonal light highlight along stem -->
+          <path class="j-part j-sheen" d="M128 24 L142 24 L142 178 C142 198 134 212 122 222 C131 208 134 192 134 178 Z" fill="rgba(255,255,255,0.22)" />
+        </svg>
+      </div>
+
+      <!-- Netflix Spectrum Light Streaks -->
+      <div id="spectrum-bars" class="spectrum-bars" aria-hidden="true"></div>
+
+      <!-- Wordmark Finale -->
+      <div id="intro-wordmark" class="intro-wordmark">
+        <span class="wordmark-text">JUHIFLIX</span>
+        <span class="wordmark-sub">AI · ML · ENGINEERING</span>
+      </div>
+    </div>
+
+    <button id="skip-intro-btn" class="skip-intro-btn" type="button">
+      Skip Intro ›
+    </button>
+  </section>
+
+  <!-- ==================== TOP NETFLIX NAVBAR ==================== -->
+  <header id="navbar" class="navbar">
+    <div class="nav-left">
+      <button class="brand-logo" type="button" data-nav="cover" aria-label="Go to Juhiflix Cover">
+        <span class="brand-j">J</span><span class="brand-rest">UHIFLIX</span>
+      </button>
+      <nav class="nav-links" aria-label="Portfolio Sections">
+        <button class="nav-link active" type="button" data-nav="cover">Cover</button>
+        <button class="nav-link" type="button" data-nav="about">About &amp; Skills</button>
+        <button class="nav-link" type="button" data-nav="projects">Projects</button>
+        <button class="nav-link" type="button" data-nav="internships">Internships</button>
+        <button class="nav-link" type="button" data-nav="achievements">Achievements</button>
+        <button class="nav-link" type="button" data-nav="contact">Contact</button>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <button id="replay-intro-btn" class="nav-pill-btn" type="button" title="Replay J Intro with Sound">
+        ↻ Replay Intro
+      </button>
+      <a class="nav-resume-btn" href="assets/Juhi_Kothari_Resume.pdf" download="Juhi_Kothari_Resume.pdf">
+        ⬇ Resume
+      </a>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Nav -->
+  <div id="mobile-nav" class="mobile-nav hidden">
+    <button class="mobile-nav-link" type="button" data-nav="cover">Cover</button>
+    <button class="mobile-nav-link" type="button" data-nav="about">01 · About &amp; Skills</button>
+    <button class="mobile-nav-link" type="button" data-nav="projects">02 · Projects</button>
+    <button class="mobile-nav-link" type="button" data-nav="internships">03 · Internships</button>
+    <button class="mobile-nav-link" type="button" data-nav="achievements">04 · Achievements</button>
+    <button class="mobile-nav-link" type="button" data-nav="contact">Contact</button>
+  </div>
+
+  <!-- ==================== MAIN APP CONTAINER ==================== -->
+  <main id="app-main" class="app-main">
+
+    <!-- ==================== COVER PAGE ==================== -->
+    <section id="view-cover" class="view-section active" aria-label="Cover Page">
+      <!-- Hero Spotlight Banner -->
+      <div class="cover-hero">
+        <div class="cover-hero-bg"></div>
+        <div class="cover-hero-grid">
+          <div class="cover-hero-copy">
+            <div class="netflix-series-tag">
+              <span class="n-badge">J</span>
+              <span>PORTFOLIO ORIGINAL · BENGALURU, INDIA</span>
+            </div>
+            <h1 class="hero-name">JUHI KOTHARI</h1>
+            <div class="hero-meta">
+              <span class="match-score">98% Match</span>
+              <span class="meta-pill">Class of 2026</span>
+              <span class="meta-pill">CGPA 9.28</span>
+              <span class="meta-badge-hd">AI / ML</span>
+              <span class="meta-badge-hd">FULL-STACK</span>
+            </div>
+            <p class="hero-summary">
+              AI/ML Engineer with experience in software development, data engineering, and intelligent systems.
+              Skilled in Python, Machine Learning, Computer Vision, LLM-powered workflows, ETL data pipelines, and
+              multi-agent systems for real-world production environments.
+            </p>
+            <div class="hero-cta-row">
+              <button class="btn-netflix-white" type="button" data-nav="about">
+                <span>▶</span> Explore My Story
+              </button>
+              <button class="btn-netflix-dark" type="button" data-nav="projects">
+                <span>◈</span> Watch Projects
+              </button>
+              <button class="btn-netflix-dark" type="button" data-nav="contact">
+                <span>✉</span> Contact Me
+              </button>
+            </div>
+          </div>
+
+          <div class="cover-hero-portrait-wrap">
+            <div class="portrait-frame">
+              <img src="assets/profile.jpeg" alt="Juhi Kothari portrait" class="portrait-img" />
+              <div class="portrait-overlay-badge">
+                <span class="dot-live"></span> Open to AI/ML &amp; SDE Roles
+              </div>
+            </div>
+            <div class="hero-quick-stats">
+              <div class="q-stat">
+                <strong>9.28</strong>
+                <span>B.E. CGPA</span>
+              </div>
+              <div class="q-stat">
+                <strong>2</strong>
+                <span>Internships</span>
+              </div>
+              <div class="q-stat">
+                <strong>3</strong>
+                <span>Papers</span>
+              </div>
+              <div class="q-stat">
+                <strong>6</strong>
+                <span>Certs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Channels / Cover Cards (Replacing "Who's Watching?") -->
+      <section class="channels-section" aria-label="Choose a Section">
+        <div class="section-heading-row">
+          <div>
+            <p class="eyebrow-red">NOW STREAMING · SELECT A CHANNEL</p>
+            <h2 class="channels-title">Choose What You Want to Explore</h2>
+          </div>
+          <p class="channels-hint">Click any of the 4 featured channels to open its full screen</p>
+        </div>
+
+        <div id="cover-channels-grid" class="channels-grid"></div>
+      </section>
+
+      <!-- Cover Quick Contact Strip -->
+      <section class="cover-contact-strip" aria-label="Quick Contact">
+        <div class="strip-inner">
+          <div>
+            <p class="eyebrow-red">DIRECT LINE</p>
+            <h3>Ready to collaborate or hire?</h3>
+            <p class="strip-sub">Reach out directly via email, phone, GitHub, or LinkedIn — or open the full Contact screen.</p>
+          </div>
+          <div class="strip-actions">
+            <a class="strip-chip" href="mailto:juhikthr@gmail.com">✉ juhikthr@gmail.com</a>
+            <a class="strip-chip" href="tel:+916363669794">📞 +91 6363669794</a>
+            <a class="strip-chip" href="https://github.com/Juhikothari" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="strip-chip" href="https://www.linkedin.com/in/juhi-kothari-b92236261/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <button class="btn-netflix-primary" type="button" data-nav="contact">Open Contact Screen ›</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== SCREEN 1: ABOUT & SKILLS ==================== -->
+    <section id="view-about" class="view-section" aria-label="About and Skills"></section>
+
+    <!-- ==================== SCREEN 2: PROJECTS ==================== -->
+    <section id="view-projects" class="view-section" aria-label="Projects"></section>
+
+    <!-- ==================== SCREEN 3: INTERNSHIPS ==================== -->
+    <section id="view-internships" class="view-section" aria-label="Internships"></section>
+
+    <!-- ==================== SCREEN 4: ACHIEVEMENTS ==================== -->
+    <section id="view-achievements" class="view-section" aria-label="Achievements"></section>
+
+    <!-- ==================== SCREEN 5: CONTACT ==================== -->
+    <section id="view-contact" class="view-section" aria-label="Contact"></section>
+
+  </main>
+
+  <!-- ==================== NETFLIX EPISODE / PROJECT MODAL ==================== -->
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close-btn" class="modal-close" type="button" aria-label="Close modal">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand"><span class="brand-j">J</span>UHIFLIX · Juhi Kothari</p>
+      <p class="footer-meta">AI &amp; ML Engineer · RNS Institute of Technology, Bengaluru · © 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
