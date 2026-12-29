@@ -1,24 +1,10 @@
-# JUHIFLIX — Juhi Kothari's Netflix-Inspired Portfolio
+# Juhi Kothari — Interactive Portfolio
 
-An interactive Netflix-themed portfolio showcasing Juhi Kothari's AI/ML Engineering, Data Engineering, Full-Stack Development, Research Publications, Internships, and Achievements.
+A cinema-inspired interactive portfolio for **Juhi Kothari** (AI/ML Engineer, Software & Data Developer, Published Researcher), featuring an animated **J → Juhi Kothari** intro, smooth **Home** channel navigation, verified **Certifications**, and **interactive Live Demos** for every project.
 
-## Features
+## Highlights
 
-- **Netflix-Style 'J' Intro Animation + Sound**: Animated 3D crimson ribbon **J** with multi-color vertical spectrum streaks and synced `assets/netflix-sound.mp3` audio (with autoplay fallback gate & `↻ Replay Intro` button).
-- **Cover Page ("Now Streaming · Select a Channel")**: Cinematic Hero Spotlight with `assets/profile.jpeg`, resume summary, quick metrics, and 4 interactive channel cards opening into dedicated screens:
-  1. **01 · About & Skills** — Profile, Education timeline, filterable Technical Stack & Extra Skills.
-  2. **02 · Projects** — Filterable AI/ML, Computer Vision, Multi-Agent, and IoT projects with Episode Details modal & GitHub links.
-  3. **03 · Internships** — Season-based breakdown of Société Générale Global Solution Centre and Adversity internships.
-  4. **04 · Achievements** — Awards (Research Excellence, iCREATE 2025 Best Paper), IEEE Xplore publications, and 6 Infosys Springboard certifications.
-- **Contact Screen & Quick Strip**: One-click Email/Phone copy, GitHub & LinkedIn links, downloadable Resume PDF (`assets/Juhi_Kothari_Resume.pdf`), and email composer form.
-
-## Running Locally
-
-Because browsers restrict certain media/fetch features on `file://` URLs, serve the folder over a local HTTP server:
-
-```powershell
-cd C:\Users\Juhi\.gemini\antigravity\scratch\juhiflix-portfolio
-C:\Users\Juhi\anaconda3\python.exe -m http.server 8080
-```
-
-Then open `http://localhost:8080` in your browser.
+- **Cinematic Intro**: Opens directly with the monogram **J**, flows through an orbital prism shockwave animation into **JUHI KOTHARI**, and transitions smoothly to the **Home** page.
+- **Home**: Hero profile, 4 section channels (**About & Skills**, **Projects**, **Internships**, **Achievements & Certs**), verified **Infosys Springboard Certifications**, and quick contact actions.
+- **Interactive Project Demos**: Every project includes a **Live Demo** simulator (YOLOv8 Workplace Monitor scenarios, AuraTunes Emotion-to-Playlist mapping, Multi-Agent Retail Inventory & Pricing sliders, Dual-Model MobileNetV2/CIFAR-10 classifier preview, and Arduino DHT11/MQ3 telemetry) alongside full architecture details and GitHub repository links.
+- **Live URL**: https://juhikothari.github.io/juhiflix-portfolio/

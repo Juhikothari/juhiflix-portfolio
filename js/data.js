@@ -1,9 +1,8 @@
-// Structured portfolio data sourced directly from Juhi Kothari's latest resume & portfolio
+// Structured portfolio data sourced directly from Juhi Kothari's resume & GitHub repositories
 
-window.JUHIFLIX_DATA = {
+window.PORTFOLIO_DATA = {
   profile: {
     name: "Juhi Kothari",
-    brand: "JUHIFLIX",
     headline: "AI/ML Engineer · Software & Data Developer · Published Researcher",
     location: "Bengaluru, India",
     email: "juhikthr@gmail.com",
@@ -17,7 +16,7 @@ window.JUHIFLIX_DATA = {
       "AI/ML Engineer with experience in software development, data engineering, and intelligent systems. Skilled in Python, Machine Learning, Computer Vision, and building AI-driven applications. Passionate about developing scalable AI solutions, LLM-powered workflows, data pipelines, and multi-agent systems for real-world production environments."
   },
 
-  // 4 Cover Page Channels (replacing "Who's Watching?")
+  // 4 Featured Home Channels (clean labels, no numeric count badges)
   channels: [
     {
       id: "about",
@@ -26,45 +25,41 @@ window.JUHIFLIX_DATA = {
       title: "About & Skills",
       subtitle: "Education, Core Tech Stack & Extra Skills",
       description:
-        "9.28 CGPA in B.E. AI & ML, complete academic timeline, programming languages, LLM/RAG stack, data engineering tools, and extra leadership & IoT skills.",
-      badge: "28+ Skills",
-      accent: "linear-gradient(135deg, #e50914 0%, #7a0309 100%)",
+        "Academic timeline at RNSIT (9.28 CGPA), Christ Junior College & Baldwin, full programming & AI/ML stack, LLM/RAG workflows, and extra engineering skills.",
+      accent: "linear-gradient(135deg, #be123c 0%, #3b0764 100%)",
       icon: "👤"
     },
     {
       id: "projects",
       number: "02",
-      tag: "JUHIFLIX ORIGINALS",
+      tag: "BUILDS & LIVE DEMOS",
       title: "Projects",
-      subtitle: "Computer Vision, Multi-Agents & Deep Learning",
+      subtitle: "AI/ML, Computer Vision & Interactive Demos",
       description:
-        "Explore YOLOv8 workplace monitoring, AuraTunes emotion-aware music AI, multi-agent retail optimization, image classification, and IoT sensor builds.",
-      badge: "5 Builds",
-      accent: "linear-gradient(135deg, #b20710 0%, #2a0a2e 100%)",
+        "Explore YOLOv8 workplace monitoring, AuraTunes emotion music AI, multi-agent retail optimization, image classification, and IoT sensors with interactive demos.",
+      accent: "linear-gradient(135deg, #e11d48 0%, #1e1b4b 100%)",
       icon: "🎬"
     },
     {
       id: "internships",
       number: "03",
-      tag: "SEASON 1 & 2",
+      tag: "INDUSTRY EXPERIENCE",
       title: "Internships",
       subtitle: "Société Générale GSC & Adversity",
       description:
-        "Enterprise ETL pipelines, SQL & Python backend engineering at Société Générale, plus full-stack REST APIs & authentication modules at Adversity.",
-      badge: "2 Roles",
-      accent: "linear-gradient(135deg, #8b0000 0%, #0f2027 100%)",
+        "Enterprise ETL pipelines, SQL & Python backend engineering at Société Générale Global Solution Centre, plus full-stack REST APIs & auth modules at Adversity.",
+      accent: "linear-gradient(135deg, #9f1239 0%, #0f172a 100%)",
       icon: "💼"
     },
     {
       id: "achievements",
       number: "04",
-      tag: "AWARDS & PRESS",
-      title: "Achievements",
+      tag: "AWARDS, PRESS & CERTS",
+      title: "Achievements & Certs",
       subtitle: "IEEE Publications, Awards & Certifications",
       description:
-        "IEEE Xplore 2025 publication, 3 co-authored papers, iCREATE 2025 Best Paper Presentation, RNSIT Research Excellence Award, and 6 Infosys Springboard certs.",
-      badge: "10+ Honors",
-      accent: "linear-gradient(135deg, #c31432 0%, #240b36 100%)",
+        "IEEE Xplore 2025 publication, co-authored research papers, iCREATE 2025 Best Paper Award, RNSIT Research Excellence Award, and Infosys Springboard certifications.",
+      accent: "linear-gradient(135deg, #d97706 0%, #881337 100%)",
       icon: "🏆"
     }
   ],
@@ -194,7 +189,7 @@ window.JUHIFLIX_DATA = {
 
   internships: [
     {
-      episode: "SEASON 2 · ENTERPRISE DATA & BACKEND",
+      episode: "ENTERPRISE DATA & BACKEND",
       role: "Software Development Intern",
       company: "Société Générale Global Solution Centre",
       focus: "SQL · Python · ETL Pipelines · Agile Engineering",
@@ -209,7 +204,7 @@ window.JUHIFLIX_DATA = {
       stack: ["Python", "SQL", "ETL Pipelines", "Data Validation", "Git", "Agile"]
     },
     {
-      episode: "SEASON 1 · FULL-STACK PRODUCT ENGINEERING",
+      episode: "FULL-STACK PRODUCT ENGINEERING",
       role: "Full Stack Developer Intern",
       company: "Adversity",
       focus: "Frontend · Backend · REST APIs · Auth",
@@ -228,18 +223,16 @@ window.JUHIFLIX_DATA = {
   projects: [
     {
       id: "yolov8-misconduct",
-      episode: "EPISODE 01 · COMPUTER VISION",
+      tag: "COMPUTER VISION · 2025",
       category: "Computer Vision",
       title: "Employee Misconduct Detection & Gender Classification",
       subtitle: "Real-Time Workplace Monitoring with YOLOv8 & MediaPipe",
-      match: "99% Match",
-      year: "2025",
       shortDesc:
         "AI-powered workplace monitoring system combining YOLOv8 object detection, MediaPipe Face Mesh landmarking, and a live Streamlit inference dashboard.",
       bullets: [
         "Developed an AI-powered workplace monitoring system using YOLOv8 for real-time employee misconduct detection and gender classification.",
         "Built end-to-end computer vision pipelines including data preprocessing, annotation, model training, and performance evaluation.",
-        "Integrated MediaPipe Face Mesh for facial landmark analysis and implemented behavior detection algorithms.",
+        "Integrated MediaPipe Face Mesh for facial landmark analysis and implemented behavior detection algorithms (drowsiness, phone usage, crowding, mouth open, eye state).",
         "Developed a Streamlit application for real-time inference, visualization, and monitoring of AI predictions.",
         "Optimized model performance through dataset curation, augmentation, and iterative experimentation."
       ],
@@ -248,17 +241,15 @@ window.JUHIFLIX_DATA = {
     },
     {
       id: "auratunes",
-      episode: "EPISODE 02 · DEEP LEARNING & HCI",
+      tag: "DEEP LEARNING & HCI · 2025",
       category: "Deep Learning",
       title: "AuraTunes – Emotion-Aware Music Recommendation",
       subtitle: "Facial Emotion Recognition + GoEmotions & DEAM Mapping",
-      match: "97% Match",
-      year: "2025",
       shortDesc:
-        "Intelligent music recommendation engine detecting real-time facial emotions with DeepFace and mapping moods via GoEmotions and DEAM datasets.",
+        "Intelligent music recommendation engine detecting real-time facial emotions with DeepFace and mapping moods via GoEmotions and DEAM datasets to curated playlists.",
       bullets: [
         "Developed an intelligent music recommendation system using facial emotion recognition and deep learning.",
-        "Integrated DeepFace for emotion detection and built an interactive Python-based interface using Tkinter.",
+        "Integrated DeepFace for real-time emotion detection (Happy, Sad, Angry, Surprise, Fear, Neutral) and built an interactive Python interface using Tkinter.",
         "Designed an emotion-to-music mapping pipeline using GoEmotions and DEAM datasets, simulating recommendation workflows similar to human-in-the-loop AI systems."
       ],
       stack: ["Python", "DeepFace", "Tkinter", "OpenCV", "TensorFlow"],
@@ -266,49 +257,44 @@ window.JUHIFLIX_DATA = {
     },
     {
       id: "retail-multiagent",
-      episode: "EPISODE 03 · MULTI-AGENT AI",
+      tag: "MULTI-AGENT AI · 2025",
       category: "Multi-Agent & LLM",
       title: "Optimizing Retail Inventory with Multi-Agents",
       subtitle: "Dynamic Pricing, Redistribution & Prophet Forecasting",
-      match: "98% Match",
-      year: "2025",
       shortDesc:
-        "Streamlit-powered multi-agent decision platform automating inventory redistribution, dynamic pricing, and predictive sales forecasting.",
+        "Streamlit-powered multi-agent decision platform automating inter-store inventory redistribution, Linear Regression dynamic pricing, and predictive forecasting.",
       bullets: [
         "Built a Streamlit-powered multi-agent decision system for inventory redistribution, dynamic pricing optimization, and sales forecasting.",
         "Designed automated workflows for data-driven decision-making, enabling real-time inventory intelligence and predictive analytics.",
-        "Implemented structured data pipelines for improving operational efficiency."
+        "Implemented structured data pipelines for improving operational efficiency across retail locations."
       ],
       stack: ["Python", "Streamlit", "Pandas", "Scikit-learn", "Linear Regression", "Prophet"],
       github: "https://github.com/Juhikothari/Optimizing-retail-inventory-with-multiagents"
     },
     {
       id: "image-classification",
-      episode: "EPISODE 04 · SUPERVISED ML",
+      tag: "SUPERVISED ML · 2024",
       category: "Deep Learning",
       title: "ML Model for Multi-Class Image Classification",
-      subtitle: "TensorFlow & Scikit-learn Experimentation Pipeline",
-      match: "95% Match",
-      year: "2024",
+      subtitle: "MobileNetV2 (ImageNet) & Custom CIFAR-10 Streamlit App",
       shortDesc:
-        "Supervised machine learning & deep learning image classification pipelines with systematic preprocessing, training, and metric evaluation.",
+        "Dual-model image classification Streamlit application supporting MobileNetV2 (1,000 ImageNet classes) and a custom-trained CIFAR-10 CNN model with confidence scoring.",
       bullets: [
-        "Developed supervised machine learning models for image classification using TensorFlow and Scikit-learn.",
-        "Built data preprocessing pipelines, trained models, and evaluated performance using standard accuracy metrics, strengthening experience in ML experimentation and model evaluation workflow."
+        "Developed supervised machine learning and CNN models for image classification using TensorFlow and Scikit-learn.",
+        "Integrated dual model switching between MobileNetV2 (ImageNet) and a custom CIFAR-10 model inside a clean Streamlit app.",
+        "Built data preprocessing pipelines, trained models, and evaluated performance using standard accuracy metrics."
       ],
-      stack: ["Python", "TensorFlow", "Scikit-learn", "NumPy", "Matplotlib"],
+      stack: ["Python", "TensorFlow", "MobileNetV2", "CIFAR-10", "Scikit-learn", "Streamlit"],
       github: "https://github.com/Juhikothari/P1-Implementation-of-ml-model-for-image-classification"
     },
     {
       id: "iot-sensor",
-      episode: "EPISODE 05 · IOT & HARDWARE",
+      tag: "IOT & HARDWARE · 2024",
       category: "IoT",
       title: "Environmental & Alcohol Sensor Monitoring System",
       subtitle: "Arduino, DHT11 & MQ3 Real-Time Circuit",
-      match: "93% Match",
-      year: "2024",
       shortDesc:
-        "Hardware-software monitoring prototype built with Arduino, DHT11 temperature/humidity sensor, and MQ3 alcohol gas sensor for live telemetry.",
+        "Hardware-software monitoring prototype built with Arduino, DHT11 temperature/humidity sensor, and MQ3 alcohol gas sensor for live safety telemetry.",
       bullets: [
         "Developed an embedded circuit integrating Arduino, DHT11 temperature & humidity sensor, and MQ3 alcohol gas sensor.",
         "Streamed and displayed real-time environmental readings for safety and condition monitoring."
@@ -325,9 +311,9 @@ window.JUHIFLIX_DATA = {
       detail: "Published peer-reviewed research on real-time computer vision & intelligent surveillance."
     },
     {
-      venue: "3 Published Research Papers",
+      venue: "Published Research",
       title: "Co-Author in AI, Machine Learning & Computer Vision",
-      detail: "Co-authored 3 published research papers spanning intelligent detection, ML models, and optimization."
+      detail: "Co-authored published research papers spanning intelligent detection, ML models, and optimization."
     }
   ],
 
