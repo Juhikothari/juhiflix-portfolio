@@ -4,60 +4,60 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Juhi Kothari | AI/ML &amp; Software Engineer</title>
-  <meta name="description" content="Interactive cinema-inspired portfolio of Juhi Kothari — AI/ML Engineer, Software &amp; Data Developer, and Published Researcher." />
+  <meta name="description" content="Interactive portfolio of Juhi Kothari — AI/ML Engineer, Software &amp; Data Developer, and Published Researcher." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Optional audio for Replay Intro / unlocked autoplay -->
   <audio id="intro-audio" preload="auto" src="assets/netflix-sound.mp3"></audio>
 
-  <!-- ==================== CINEMATIC 'J' -> 'JUHI KOTHARI' INTRO ==================== -->
+  <!-- ==================== CINEMATIC 'J' -> AURORA HORIZON -> 'JUHI KOTHARI' INTRO ==================== -->
   <section id="intro-overlay" class="intro-overlay" aria-label="Intro Animation">
     <div class="intro-ambient"></div>
 
     <div id="intro-stage" class="intro-stage">
-      <!-- Phase 1: Only the letter J -->
-      <div id="j-emblem-wrap" class="j-emblem-wrap">
-        <svg class="j-ribbon-svg" viewBox="0 0 220 280" width="220" height="280" role="img" aria-label="J Monogram">
-          <defs>
-            <linearGradient id="jGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#fb7185" />
-              <stop offset="45%" stop-color="#e11d48" />
-              <stop offset="100%" stop-color="#9f1239" />
-            </linearGradient>
-            <linearGradient id="jGradFold" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#500724" />
-              <stop offset="60%" stop-color="#881337" />
-              <stop offset="100%" stop-color="#310618" />
-            </linearGradient>
-            <linearGradient id="jGradGold" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#fda4af" />
-              <stop offset="100%" stop-color="#f59e0b" />
-            </linearGradient>
-            <filter id="jGlow" x="-30%" y="-30%" width="160%" height="160%">
-              <feDropShadow dx="0" dy="0" stdDeviation="16" flood-color="#e11d48" flood-opacity="0.7" />
-            </filter>
-          </defs>
+      <!-- Floating aurora sparks spawned by JS -->
+      <div id="aurora-sparks" class="aurora-sparks" aria-hidden="true"></div>
 
-          <path class="j-part j-crown" d="M68 24 L178 24 L178 60 L68 60 Z" fill="url(#jGradGold)" />
-          <path class="j-part j-fold" d="M126 56 L168 56 L168 184 C168 232 136 258 92 258 C56 258 34 238 26 212 L62 194 C66 208 77 218 92 218 C113 218 126 204 126 180 Z" fill="url(#jGradFold)" />
-          <path class="j-part j-stem" filter="url(#jGlow)" d="M128 24 L172 24 L172 180 C172 228 140 258 94 258 C58 258 32 238 24 208 L63 190 C68 206 79 216 94 216 C115 216 128 202 128 178 Z" fill="url(#jGradMain)" />
-          <path class="j-part j-sheen" d="M128 24 L142 24 L142 178 C142 198 134 212 122 222 C131 208 134 192 134 178 Z" fill="rgba(255,255,255,0.28)" />
-        </svg>
-      </div>
+      <!-- Phase 1: Only J -> Phase 2: J glides left + horizontal aurora beam unveils JUHI KOTHARI -->
+      <div class="intro-lockup">
+        <div id="j-emblem-wrap" class="j-emblem-wrap">
+          <svg class="j-ribbon-svg" viewBox="0 0 220 280" width="220" height="280" role="img" aria-label="J Monogram">
+            <defs>
+              <linearGradient id="jGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#67e8f9" />
+                <stop offset="48%" stop-color="#14b8a6" />
+                <stop offset="100%" stop-color="#0f766e" />
+              </linearGradient>
+              <linearGradient id="jGradFold" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#042f2e" />
+                <stop offset="60%" stop-color="#115e59" />
+                <stop offset="100%" stop-color="#082f49" />
+              </linearGradient>
+              <linearGradient id="jGradAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#a5f3fc" />
+                <stop offset="100%" stop-color="#facc15" />
+              </linearGradient>
+              <filter id="jGlow" x="-30%" y="-30%" width="160%" height="160%">
+                <feDropShadow dx="0" dy="0" stdDeviation="16" flood-color="#14b8a6" flood-opacity="0.72" />
+              </filter>
+            </defs>
 
-      <!-- Phase 2: Orbital shockwave + prism light sweep (distinct animation) -->
-      <div class="intro-ring" aria-hidden="true"></div>
-      <div class="intro-ring intro-ring-2" aria-hidden="true"></div>
-      <div id="prism-streams" class="prism-streams" aria-hidden="true"></div>
+            <path class="j-part j-crown" d="M68 24 L178 24 L178 60 L68 60 Z" fill="url(#jGradAccent)" />
+            <path class="j-part j-fold" d="M126 56 L168 56 L168 184 C168 232 136 258 92 258 C56 258 34 238 26 212 L62 194 C66 208 77 218 92 218 C113 218 126 204 126 180 Z" fill="url(#jGradFold)" />
+            <path class="j-part j-stem" filter="url(#jGlow)" d="M128 24 L172 24 L172 180 C172 228 140 258 94 258 C58 258 32 238 24 208 L63 190 C68 206 79 216 94 216 C115 216 128 202 128 178 Z" fill="url(#jGradMain)" />
+            <path class="j-part j-sheen" d="M128 24 L142 24 L142 178 C142 198 134 212 122 222 C131 208 134 192 134 178 Z" fill="rgba(255,255,255,0.32)" />
+          </svg>
+        </div>
 
-      <!-- Phase 3: JUHI KOTHARI reveal -->
-      <div id="intro-wordmark" class="intro-wordmark">
-        <span class="wordmark-text">JUHI KOTHARI</span>
-        <span class="wordmark-sub">AI · ML · SOFTWARE ENGINEERING</span>
+        <div class="horizon-beam" aria-hidden="true"></div>
+
+        <div id="intro-wordmark" class="intro-wordmark">
+          <span class="wordmark-text">JUHI KOTHARI</span>
+          <span class="wordmark-sub">AI · ML · SOFTWARE ENGINEERING</span>
+        </div>
       </div>
     </div>
 

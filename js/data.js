@@ -16,7 +16,7 @@ window.PORTFOLIO_DATA = {
       "AI/ML Engineer with experience in software development, data engineering, and intelligent systems. Skilled in Python, Machine Learning, Computer Vision, and building AI-driven applications. Passionate about developing scalable AI solutions, LLM-powered workflows, data pipelines, and multi-agent systems for real-world production environments."
   },
 
-  // 4 Featured Home Channels (clean labels, no numeric count badges)
+  // 4 Featured Home Channels (Aurora Teal, Ocean Sapphire, Emerald Slate & Champagne Gold)
   channels: [
     {
       id: "about",
@@ -26,7 +26,7 @@ window.PORTFOLIO_DATA = {
       subtitle: "Education, Core Tech Stack & Extra Skills",
       description:
         "Academic timeline at RNSIT (9.28 CGPA), Christ Junior College & Baldwin, full programming & AI/ML stack, LLM/RAG workflows, and extra engineering skills.",
-      accent: "linear-gradient(135deg, #be123c 0%, #3b0764 100%)",
+      accent: "linear-gradient(135deg, #0d9488 0%, #0f172a 100%)",
       icon: "👤"
     },
     {
@@ -37,7 +37,7 @@ window.PORTFOLIO_DATA = {
       subtitle: "AI/ML, Computer Vision & Interactive Demos",
       description:
         "Explore YOLOv8 workplace monitoring, AuraTunes emotion music AI, multi-agent retail optimization, image classification, and IoT sensors with interactive demos.",
-      accent: "linear-gradient(135deg, #e11d48 0%, #1e1b4b 100%)",
+      accent: "linear-gradient(135deg, #0284c7 0%, #0f172a 100%)",
       icon: "🎬"
     },
     {
@@ -48,7 +48,7 @@ window.PORTFOLIO_DATA = {
       subtitle: "Société Générale GSC & Adversity",
       description:
         "Enterprise ETL pipelines, SQL & Python backend engineering at Société Générale Global Solution Centre, plus full-stack REST APIs & auth modules at Adversity.",
-      accent: "linear-gradient(135deg, #9f1239 0%, #0f172a 100%)",
+      accent: "linear-gradient(135deg, #059669 0%, #0b1118 100%)",
       icon: "💼"
     },
     {
@@ -59,7 +59,7 @@ window.PORTFOLIO_DATA = {
       subtitle: "IEEE Publications, Awards & Certifications",
       description:
         "IEEE Xplore 2025 publication, co-authored research papers, iCREATE 2025 Best Paper Award, RNSIT Research Excellence Award, and Infosys Springboard certifications.",
-      accent: "linear-gradient(135deg, #d97706 0%, #881337 100%)",
+      accent: "linear-gradient(135deg, #ca8a04 0%, #0f172a 100%)",
       icon: "🏆"
     }
   ],

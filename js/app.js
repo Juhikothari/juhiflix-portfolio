@@ -3,7 +3,7 @@
   const audioEl = document.getElementById("intro-audio");
   const introOverlay = document.getElementById("intro-overlay");
   const introStage = document.getElementById("intro-stage");
-  const prismStreams = document.getElementById("prism-streams");
+  const auroraSparks = document.getElementById("aurora-sparks");
   const skipIntroBtn = document.getElementById("skip-intro-btn");
   const replayIntroBtn = document.getElementById("replay-intro-btn");
 
@@ -18,16 +18,24 @@
   let activeSkillFilter = "All";
   let activeProjectFilter = "All";
 
-  const PRISM_COLORS = [
-    "#e11d48", "#fb7185", "#f59e0b", "#818cf8", "#34d399",
-    "#f43f5e", "#fbbf24", "#6366f1", "#e11d48", "#fda4af"
-  ];
-
-  function buildPrismStreams() {
-    if (!prismStreams) return;
-    prismStreams.innerHTML = PRISM_COLORS.map(
-      (c) => `<span class="prism-beam" style="background:${c};"></span>`
-    ).join("");
+  function buildAuroraSparks() {
+    if (!auroraSparks) return;
+    const sparks = [
+      { left: "18%", top: "42%", size: 6, color: "#22d3ee", delay: "0.95s" },
+      { left: "28%", top: "58%", size: 4, color: "#fde047", delay: "1.05s" },
+      { left: "38%", top: "36%", size: 5, color: "#14b8a6", delay: "1.12s" },
+      { left: "48%", top: "62%", size: 7, color: "#99f6e4", delay: "1.0s" },
+      { left: "58%", top: "38%", size: 5, color: "#eab308", delay: "1.15s" },
+      { left: "66%", top: "56%", size: 4, color: "#22d3ee", delay: "1.2s" },
+      { left: "74%", top: "44%", size: 6, color: "#fde047", delay: "1.08s" },
+      { left: "82%", top: "54%", size: 5, color: "#14b8a6", delay: "1.25s" }
+    ];
+    auroraSparks.innerHTML = sparks
+      .map(
+        (s) =>
+          `<span class="aurora-spark" style="left:${s.left};top:${s.top};width:${s.size}px;height:${s.size}px;background:${s.color};box-shadow:0 0 14px ${s.color};animation-delay:${s.delay};"></span>`
+      )
+      .join("");
   }
 
   function finishIntro() {
@@ -39,7 +47,7 @@
     document.body.classList.remove("intro-locked");
   }
 
-  // Starts immediately with ONLY 'J' -> prism shockwave animation -> JUHI KOTHARI -> Home
+  // Starts immediately with ONLY 'J' -> J glides left + horizontal aurora beam unveils JUHI KOTHARI -> Home
   function runIntroAnimation(tryAudio) {
     if (introTimer) clearTimeout(introTimer);
 
@@ -62,7 +70,7 @@
   }
 
   function initIntro() {
-    buildPrismStreams();
+    buildAuroraSparks();
     const params = new URLSearchParams(window.location.search);
     if (params.get("skipIntro") === "1") {
       finishIntro();
